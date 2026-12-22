@@ -1,0 +1,9 @@
+[project]
+name = "modelpit-backend"
+version = "0.1.0"
+description = "ModelPit Python backend, price feed, AI agents, and decision validation"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
